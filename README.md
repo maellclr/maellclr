@@ -1,50 +1,43 @@
-<h1 align="center">Salut ! Je m'appelle Mael Lecler 👋</h1>
-<h3 align="center">Étudiant en BUT Réseaux et Télécommunications</h3>
+# Salut, moi c'est Mael 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maellclr&label=Vues%20du%20profil&color=0e75b6&style=flat-square" alt="Vues du profil de maellclr" />
-</p>
+**Étudiant en informatique (BUT Réseaux & Télécoms) | Passionné de cybersécurité**
 
----
-
-### 👨‍💻 À propos de moi
-
-- 🎓 **Formation :** BUT Réseaux et Télécoms
-- 🔭 **Centres d'intérêt :** Administration système, infrastructures réseaux, cybersécurité et automatisation
-- 📄 **Mon CV :** [Consulter mon CV sur Canva](https://canva.link/0ezasny2rpxykjq)
-- 📫 **Me contacter :** [maellecler@gmail.com](mailto:maellecler@gmail.com)
+Actuellement en études dans le domaine des réseaux et des télécommunications, je me spécialise progressivement dans la **cybersécurité**. Cet espace me sert de vitrine technique pour centraliser mes travaux, mes scripts et mes futurs projets.
 
 ---
 
-### 🛠️ Langages et outils
+### 🛠️ Compétences & Environnement
+
+**Langages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+
+**Systèmes & Outils**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📂 Projets
+
+*Mes premiers dépôts et travaux pratiques arrivent prochainement ici !*
+
+---
+
+### 📊 Statistiques GitHub
 
 <p align="left">
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=maellclr&show_icons=true&theme=default&hide_border=true&locale=fr" alt="Statistiques GitHub de maellclr" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maellclr&layout=compact&theme=default&hide_border=true&locale=fr" alt="Langages les plus utilisés par maellclr" height="165" />
 </p>
 
 ---
 
-### 🌐 Me retrouver sur les réseaux
+### 📫 Me contacter
 
-<p align="left">
-  <a href="https://instagram.com/mael_lclr" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram mael_lclr" height="30" width="40" />
-  </a>
-  <a href="https://discord.com/users/721993227485315072" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord Mael" height="30" width="40" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([TON_LIEN_LINKEDIN](https://www.linkedin.com/in/mael-l-221b6743b/))
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](mael_lclr)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](721993227485315072)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](maellecler@gmail.com)
