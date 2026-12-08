@@ -35,6 +35,7 @@ Actuellement en études dans le domaine des réseaux et des télécommunications
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maellclr&theme=default" alt="Statistiques de maellclr" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maellclr&theme=default" alt="Langages de maellclr" />
 </p>
+
 ---
 
 ### 📫 Me contacter
