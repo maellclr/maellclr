@@ -21,7 +21,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=maellclr&show_icons=true&locale=en&layout=compact" alt="maellclr" /></p>
 
-<p> <img align="center" src="https://github-readme-stats.vercel.app/api?username=maellclr&show_icons=true&locale=en" alt="maellclr" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=maellclr&" alt="maellclr" /></p>
 
