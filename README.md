@@ -26,13 +26,15 @@ Actuellement en études dans le domaine des réseaux et des télécommunications
 
 ---
 
+
 ### 📊 Statistiques GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=maellclr&show_icons=true&theme=default&hide_border=true&locale=fr" alt="Statistiques GitHub de maellclr" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maellclr&layout=compact&theme=default&hide_border=true&locale=fr" alt="Langages les plus utilisés par maellclr" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maellclr&theme=default" alt="Détails du profil de maellclr" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maellclr&theme=default" alt="Statistiques de maellclr" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maellclr&theme=default" alt="Langages de maellclr" />
 </p>
-
 ---
 
 ### 📫 Me contacter
